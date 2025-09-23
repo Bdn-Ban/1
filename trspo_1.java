@@ -22,7 +22,6 @@ public class trspo_1 {
 
     }
 
-    // Послідовний метод
     private static double calculatePiSingleThread(int points) {
         Random random = new Random();
         int insideCircle = 0;
