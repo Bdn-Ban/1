@@ -2,7 +2,6 @@ import java.util.Random;
 
 public class trspo_1 {
     private static final int TOTAL_POINTS = 1_000_000;
-
     public static void main(String[] args) throws InterruptedException {
         // Послідовний розрахунок
         long start = System.currentTimeMillis();
